@@ -1,0 +1,33 @@
+# twistortrades.co
+# Prepared by Twistor Holdings LLC. Agent front door: /llms.txt. Every
+# agent must follow the rules in /llms.txt before reading or acting.
+# The page itself carries noindex, nofollow while it is a prelaunch
+# preview. Posture, same as twistor.co: AI search and user agents acting
+# for a person may read the page. Training crawlers may not.
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: *
+Allow: /
